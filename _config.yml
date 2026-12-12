@@ -13,6 +13,12 @@ author:
   github           : "Vicent0205"
   twitter          : "junteng88716710"
 
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+  - files
+
 # Collections
 collections:
   teaching:
