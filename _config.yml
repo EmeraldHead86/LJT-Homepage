@@ -28,6 +28,7 @@ publication_category:
     title: 'Conference Papers'
 
 breadcrumbs: false
+words_per_minute: 160
 future: true
 read_more: "disabled"
 talkmap_link: false
@@ -37,6 +38,11 @@ comments:
 
 atom_feed:
   hide: false
+
+include:
+  - .htaccess
+  - _pages
+  - files
 
 markdown: kramdown
 highlighter: rouge
